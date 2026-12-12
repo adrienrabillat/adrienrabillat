@@ -89,6 +89,15 @@ Site optimisé pour le référencement local et les moteurs de réponse IA, pris
 <a href="https://sophrologie-cfriderich.fr">Site</a> · projet client
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://atelier-des-soins.fr"><img src="assets/atelier-des-soins.jpg" alt="L'Atelier des Soins"></a>
+<b>L'Atelier des Soins</b><br>
+Site d'un institut de beauté à Paris 8ᵉ : une page par famille de soins avec durées et prix, guides pour les recherches locales, données structurées, demande de rendez-vous par e-mail.<br>
+<sub>Astro · Tailwind · Vercel · Resend · SEO local</sub><br>
+<a href="https://atelier-des-soins.fr">Site</a> · projet client
+</td>
+</tr>
 </table>
 
 ### Maquettes de sites vitrines
